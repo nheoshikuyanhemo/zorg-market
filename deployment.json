@@ -1,0 +1,9 @@
+{
+  "contractAddress": "0x1EDCcAfb426B34edD1193D23D78Bd63721a7eF94",
+  "deployer": "0xb50b87Cca4FD3cC57Bf253507aBF09cEDE3072a1",
+  "network": "arch-testnet",
+  "chainId": 5042002,
+  "nativeCurrency": "USDC",
+  "listingFee": "0.01 USDC",
+  "timestamp": "2025-11-08T23:17:58.331Z"
+}
